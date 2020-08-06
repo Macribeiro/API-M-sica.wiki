@@ -1,0 +1,1 @@
+Este projeto foi criado a partir de um trabalho da faculdade, onde o Professor pediu para que cada estudante criasse uma API com qualquer tema que ele quisesse. Então decidi fazer uma sobre letras (lyrics) de músicas.
